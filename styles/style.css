@@ -43,6 +43,8 @@ ol {
   gap: 30px;
   padding: 133px 30px;
   width: 100%;
+  justify-content: center;
+  align-items: center;
 }
 
 .result {
@@ -62,12 +64,14 @@ ol {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: center;
 }
 
 .search-form {
-  display: flex;
+  display: grid;
+  grid-template-columns: 225px 212px 194px;
   justify-content: space-between;
-  align-items: flex-end;
+  align-items: end;
   gap: 20px;
   width: 711px;
 }
@@ -139,6 +143,7 @@ ol {
   height: 103px;
   object-fit: cover;
   object-position: center;
+  flex-shrink: 0;
 }
 
 .content__video-card-title {
@@ -199,17 +204,25 @@ ol {
 }
 
 .search-form__textfield {
+  width: 100%;
+  min-width: 0;
+  font-family: "Fira Sans Condensed", sans-serif;
   background-color: transparent;
   font-weight: 400;
-  font-style: normal;
   font-size: 18px;
   line-height: 1;
-  border-width: 1px 0px 1px 0px;
+  border-width: 1px 0;
   border-style: solid;
-  border-color: rgba(255, 255, 255, 1);
+  border-color: #fff;
   color: #fff;
-  appearance: none;
-  outline: none;
+}
+
+.search-form__fieldset:first-of-type {
+  min-width: 0;
+}
+
+.search-form__fieldset:first-of-type .search-form__label {
+  width: 100%;
 }
 
 .search-form__textfield::placeholder {
@@ -217,8 +230,7 @@ ol {
 }
 
 .search-form__label:has(:focus-visible) {
-  border: 1px solid #fff;
-  padding: 1px;
+  outline: 1px solid #fff;
 }
 
 .search-form__pseudo-checkbox {
@@ -250,40 +262,36 @@ ol {
 }
 
 .search-form__label:has(.search-form__checkbox:focus-visible) {
-  border: 2px solid #fff;
-  padding: 1px;
+  outline: 2px solid #fff;
 }
 
 .button {
+  font-family: "Fira Sans Condensed", sans-serif;
   border: 1px solid rgba(255, 255, 255, 1);
   font-weight: 700;
   font-style: bold;
   font-size: 18px;
-  line-height: 1;
   text-align: center;
   background-color: transparent;
   color: rgba(255, 255, 255, 1);
   cursor: pointer;
   appearance: none;
   outline: none;
+  height: 34px !important;
+  opacity: 1;
+  gap: 10px;
 }
 
 .search-form__submit-button {
-  width: 194px;
-  height: 34px;
-  opacity: 1;
-  gap: 10px;
-  top: 20px;
-  left: 517px;
+  min-width: 194px;
   align-self: end;
 }
 
 .more-button {
   width: 390px;
-  height: 34px;
-  opacity: 1;
-  gap: 10px;
+  margin-top: 30px;
 }
+
 
 .button:active {
   background-color: rgba(84, 80, 80, 1);
@@ -298,33 +306,24 @@ ol {
   outline: 1px solid #fff;
 }
 
-.content__card-link_current:active {
+.content__card-link:active {
   background-color: rgba(84, 80, 80, 1);
 }
 
-.content__card-link_current:hover {
+.content__card-link:hover {
   text-decoration: underline;
   text-decoration-style: solid;
 }
 
-.content__card-link_current:focus-visible {
+.content__card-link:focus-visible {
   outline: 1px solid #fff;
 }
 
-.preloader {
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  background-color: rgba(0, 0, 0, 0.7);
-  display: flex;
-  justify-content: center;
-  align-items: center;
-}
-
-.content__list-item:last-child {
-  margin-bottom: 30px;
+.button.more-button {
+  height: 40px;
+  min-height: 40px;
+  flex-shrink: 0;
+  box-sizing: border-box;
 }
 
 /* Кастомный скроллбар */
