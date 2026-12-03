@@ -13,17 +13,27 @@ html {
   min-block-size: 100%;
   margin: auto;
   color: #fff;
-  font-family: 'Fira Sans Condensed', sans-serif;
+  font-family: "Fira Sans Condensed", sans-serif;
   font-size: 18px;
   background-color: #1b1919;
 }
 
-h1, h2, h3, h4, p, ul, ol, li, blockquote, fieldset {
+h1,
+h2,
+h3,
+h4,
+p,
+ul,
+ol,
+li,
+blockquote,
+fieldset {
   margin: 0;
   padding: 0;
 }
 
-ul, ol {
+ul,
+ol {
   list-style: none;
 }
 
@@ -75,7 +85,7 @@ ul, ol {
 }
 
 .title {
-  font-family: 'Oswald', sans-serif;
+  font-family: "Oswald", sans-serif;
   font-weight: 700;
   font-size: 75px;
   line-height: 0.94;
@@ -132,7 +142,7 @@ ul, ol {
 }
 
 .content__video-card-title {
-  font-family: 'Oswald', sans-serif;
+  font-family: "Oswald", sans-serif;
   font-weight: 700;
   font-size: 30px;
   line-height: 1;
@@ -149,13 +159,13 @@ ul, ol {
   color: rgba(84, 80, 80, 1);
 }
 
-.content__video-card-description{
+.content__video-card-description {
   font-weight: 400;
   font-style: normal;
   font-size: 18px;
-  line-height: 16.2px; 
-  line-clamp: 2; 
-  }
+  line-height: 16.2px;
+  line-clamp: 2;
+}
 
 .visually-hidden {
   position: absolute;
@@ -199,7 +209,7 @@ ul, ol {
   border-color: rgba(255, 255, 255, 1);
   color: #fff;
   appearance: none;
-  outline: none; 
+  outline: none;
 }
 
 .search-form__textfield::placeholder {
@@ -218,7 +228,7 @@ ul, ol {
   padding: 1px;
   cursor: pointer;
   outline: none;
-  appearance: none; 
+  appearance: none;
 }
 
 .search-form__pseudo-checkbox::after {
@@ -227,7 +237,7 @@ ul, ol {
   background-color: #fff;
   width: 100%;
   height: 100%;
-  opacity: 0
+  opacity: 0;
 }
 
 .search-form__checkbox:checked + .search-form__pseudo-checkbox::after {
@@ -239,9 +249,9 @@ ul, ol {
   text-decoration-style: solid;
 }
 
-.search-form__label:has(.search-form__checkbox:focus-visible) { 
-  border: 2px solid #fff; 
-  padding: 1px; 
+.search-form__label:has(.search-form__checkbox:focus-visible) {
+  border: 2px solid #fff;
+  padding: 1px;
 }
 
 .button {
@@ -308,7 +318,7 @@ ul, ol {
   right: 0;
   bottom: 0;
   background-color: rgba(0, 0, 0, 0.7);
-  display: flex;   
+  display: flex;
   justify-content: center;
   align-items: center;
 }
@@ -327,5 +337,5 @@ ul, ol {
 }
 
 .custom-scrollbar::-webkit-scrollbar-thumb {
-  background-color: #D9D9D9;
+  background-color: #d9d9d9;
 }
