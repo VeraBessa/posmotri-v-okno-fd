@@ -111,14 +111,17 @@ ul, ol {
 .content__video-card {
   display: flex;
   flex-direction: row;
-  justify-content: space-between;
+  justify-content: space-around;
   align-items: flex-start;
   width: 100%;
 }
 
-.content__video-card-description-container {
+.content__video-card-title {
   flex-grow: 1;
-  padding-right: 15px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  width: 196px;
 }
 
 .content__video-card-thumbnail {
@@ -172,6 +175,9 @@ ul, ol {
 
 .search-form__fieldset {
   border: none;
+  display: flex;
+  gap: 10px;
+  flex-direction: column;
 }
 
 .search-form__label {
@@ -305,6 +311,10 @@ ul, ol {
   display: flex;   
   justify-content: center;
   align-items: center;
+}
+
+.content__list-item:last-child {
+  margin-bottom: 30px;
 }
 
 /* Кастомный скроллбар */
