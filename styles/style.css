@@ -227,7 +227,7 @@ ol {
 
 .search-form__label:has(:focus-visible) {
   outline: 1px solid #fff;
-  padding: 1px;
+  padding: 1px 1px 0;
 }
 
 .search-form__pseudo-checkbox {
@@ -238,7 +238,6 @@ ol {
   cursor: pointer;
   outline: none;
   appearance: none;
-  margin-bottom: 7px;
 }
 
 .search-form__pseudo-checkbox::after {
