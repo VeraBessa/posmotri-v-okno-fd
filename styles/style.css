@@ -16,6 +16,9 @@ html {
   font-family: "Fira Sans Condensed", sans-serif;
   font-size: 18px;
   background-color: #1b1919;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
 h1,
@@ -43,8 +46,6 @@ ol {
   gap: 30px;
   padding: 133px 30px;
   width: 100%;
-  justify-content: center;
-  align-items: center;
 }
 
 .result {
@@ -136,6 +137,12 @@ ol {
   overflow: hidden;
   text-overflow: ellipsis;
   width: 196px;
+  font-family: "Oswald", sans-serif;
+  font-weight: 700;
+  font-size: 30px;
+  line-height: 1;
+  text-transform: uppercase;
+  margin-bottom: 5px;
 }
 
 .content__video-card-thumbnail {
@@ -146,30 +153,18 @@ ol {
   flex-shrink: 0;
 }
 
-.content__video-card-title {
-  font-family: "Oswald", sans-serif;
-  font-weight: 700;
-  font-size: 30px;
-  line-height: 1;
-  text-transform: uppercase;
-  margin-bottom: 5px;
-}
-
 .content__video-card-description {
   font-size: 18px;
   line-height: 1;
-}
-
-.content__accent {
-  color: rgba(84, 80, 80, 1);
-}
-
-.content__video-card-description {
   font-weight: 400;
   font-style: normal;
   font-size: 18px;
   line-height: 16.2px;
   line-clamp: 2;
+}
+
+.content__accent {
+  color: rgba(84, 80, 80, 1);
 }
 
 .visually-hidden {
