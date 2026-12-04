@@ -239,7 +239,7 @@ ol {
   cursor: pointer;
   outline: none;
   appearance: none;
-  margin-bottom: 7px;
+  margin-bottom: 8px;
 }
 
 .search-form__pseudo-checkbox::after {
