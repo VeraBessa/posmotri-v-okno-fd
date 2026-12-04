@@ -185,7 +185,7 @@ ol {
   border: none;
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 5px;
 }
 
 .search-form__label {
@@ -210,7 +210,6 @@ ol {
   border-color: #fff;
   color: #fff;
   outline: none;
-  margin-bottom: 2px;
 }
 
 .search-form__fieldset:first-of-type {
@@ -227,6 +226,7 @@ ol {
 
 .search-form__label:has(:focus-visible) {
   outline: 1px solid #fff;
+  padding: 1px;
 }
 
 .search-form__pseudo-checkbox {
