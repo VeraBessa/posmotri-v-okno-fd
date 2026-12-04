@@ -277,7 +277,7 @@ ol {
   cursor: pointer;
   appearance: none;
   outline: none;
-  height: 34px !important;
+  height: 34px;
   opacity: 1;
   gap: 10px;
 }
@@ -291,7 +291,6 @@ ol {
   width: 390px;
   margin-top: 30px;
 }
-
 
 .button:active {
   background-color: rgba(84, 80, 80, 1);
