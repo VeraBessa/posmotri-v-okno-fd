@@ -318,13 +318,6 @@ ol {
   outline: 1px solid #fff;
 }
 
-.button.more-button {
-  height: 40px;
-  min-height: 40px;
-  flex-shrink: 0;
-  box-sizing: border-box;
-}
-
 /* Кастомный скроллбар */
 .custom-scrollbar::-webkit-scrollbar {
   width: 4px;
