@@ -72,7 +72,7 @@ ol {
   display: grid;
   grid-template-columns: 225px 212px 194px;
   column-gap: 40px;
-  align-items: end;
+  align-items: start;
   width: 711px;
 }
 
@@ -280,7 +280,6 @@ ol {
 
 .search-form__submit-button {
   width: 194px;
-  min-width: 0;
   align-self: end;
 }
 
