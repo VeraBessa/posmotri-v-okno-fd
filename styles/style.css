@@ -71,9 +71,8 @@ ol {
 .search-form {
   display: grid;
   grid-template-columns: 225px 212px 194px;
-  justify-content: space-between;
+  column-gap: 40px;
   align-items: end;
-  gap: 20px;
   width: 711px;
 }
 
@@ -182,10 +181,11 @@ ol {
 }
 
 .search-form__fieldset {
+  min-width: 0;
   border: none;
   display: flex;
-  gap: 11px;
   flex-direction: column;
+  gap: 10px;
 }
 
 .search-form__label {
@@ -279,7 +279,8 @@ ol {
 }
 
 .search-form__submit-button {
-  min-width: 194px;
+  width: 194px;
+  min-width: 0;
   align-self: end;
 }
 
