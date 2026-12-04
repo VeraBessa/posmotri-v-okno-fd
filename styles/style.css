@@ -184,7 +184,7 @@ ol {
 .search-form__fieldset {
   border: none;
   display: flex;
-  gap: 10px;
+  gap: 8px;
   flex-direction: column;
 }
 
