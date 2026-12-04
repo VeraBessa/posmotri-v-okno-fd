@@ -211,7 +211,6 @@ ol {
   color: #fff;
   outline: none;
   margin-bottom: 2px;
-  margin-top: 3px;
 }
 
 .search-form__fieldset:first-of-type {
@@ -239,7 +238,7 @@ ol {
   cursor: pointer;
   outline: none;
   appearance: none;
-  margin-bottom: 8px;
+  margin-bottom: 7px;
 }
 
 .search-form__pseudo-checkbox::after {
